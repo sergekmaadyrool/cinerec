@@ -1,0 +1,51 @@
+# виртуальное окружение
+.venv/
+venv/
+env/
+
+# данные и кэш — слишком большие для git, скачиваются отдельно
+Data/
+cache/
+static/posters/
+
+# служебные файлы Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# среда разработки
+.vscode/
+.idea/
+
+# служебное
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# локальные ключи и токены
+.env
+
+# личные заметки — в репозиторий не нужны
+ОБЪЯСНЕНИЕ_ПРОЕКТА.md
+ЗАЩИТА.md
+
+# черновики отчёта
+report/*.pdf
+report/preview*/
+report/check_page*.png
+report/preview_pdf_page*.png
+figures/*.log
+figures/*.err
+report/*.png
+report/slides_check/
+# временные файлы Office
+~\$*
+# отчёт и презентация — не для репозитория
+report/
+build_report.py
+build_presentation.py
+report_helpers.py
+report_figures.py
+РАЗБОР_КОДА.md
