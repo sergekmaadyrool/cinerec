@@ -42,8 +42,7 @@ report/*.png
 report/slides_check/
 # временные файлы Office
 ~\$*
-# отчёт и презентация — не для репозитория
-report/
+# скрипты сборки и личные заметки
 build_report.py
 build_presentation.py
 report_helpers.py
